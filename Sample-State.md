@@ -36,26 +36,31 @@
     profile: {
       1: {
         id: 1,
+        display_name: "Homer Simpson",
         bio: "Doh!",
         user_id: 1
       },
       2: {
         id: 2,
+        display_name: "Dolores.",
         bio: "Have you ever seen a world so full of splendor? It looks like the stars have been scattered across the ground.",
         user_id: 2
       },
       3: {
         id: 3,
+        display_name: "Ronald, the McDonald",
         bio: "Yo quiero Taco Bell....oh wait....",
         user_id: 3
       },
       4: {
         id: 4,
+        display_name: "Ash Ketchum",
         bio: "I wanna be the very best, like no one ever was",
         user_id: 4
       },
       5: {
         id: 5,
+        display_name: "Morty",
         bio: "Wubba Lubba Dub Dub! It's time to get schwifty in here!",
         user_id: 5
       },
@@ -140,4 +145,5 @@
   },
   session: { currentUserId: 7 }
 }
+
 ```
