@@ -23,6 +23,7 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `            | integer   | not null, primary key
+`display_name `  | string    |
 `bio `           | text      |
 `user_id  `      | integer   | not null
 
