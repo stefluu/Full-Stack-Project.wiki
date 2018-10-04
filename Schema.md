@@ -71,7 +71,7 @@ column name     | data type | details
 - a comment belongs to a user
 
 
-## `Following - who user is following`
+## `Following`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `            | integer   | not null, primary key
