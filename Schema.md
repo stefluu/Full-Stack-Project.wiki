@@ -6,6 +6,7 @@ column name     | data type | details
 `email  `         | string    | not null, indexed, unique
 `display_name `   | string    |
 `bio `            | text      |
+`privacy `        | boolean   | not null, default: false
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
 
@@ -18,6 +19,8 @@ column name     | data type | details
 - profile pic img url not needed -> use AWS
 
 - bio/display_name to be rendered onto user profile pg
+
+- by default, when an account is made, profile privacy is defaulted to false, meaning the profile is public
 
 ## `Images`
 column name     | data type | details
