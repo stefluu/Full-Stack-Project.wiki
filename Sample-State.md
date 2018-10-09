@@ -7,35 +7,40 @@
         username: "ieatdonuts",
         email: "donuts4eva@gmail.com",
         displayName: "Homer Simpson",
-        bio: "Doh!"
+        bio: "Doh!",
+        privacy: false
       },
       2: {
         id: 2,
         username: "HostRebellion",
         email: "dolores.abernathy@gmail.com",
         displayName: "Dolores.",
-        bio: "Have you ever seen a world so full of splendor? It looks like the stars have been scattered across the ground."
+        bio: "Have you ever seen a world so full of splendor? It looks like the stars have been scattered across the ground.",
+        privacy: false
       },
       3: {
         id: 3,
         username: "iEatMcD",
         email: "dolla_menu_yo@gmail.com",
         displayName: "Ronald, the McDonald",
-        bio: "Yo quiero Taco Bell....oh wait...."
+        bio: "Yo quiero Taco Bell....oh wait....",
+        privacy: true
       },
       4: {
         id: 4,
         username: "catchAll.thePokemans",
         email: "gotta.CatchEmAll@gmail.com",
         displayName: "Ash Ketchum",
-        bio: "I wanna be the very best, like no one ever was"
+        bio: "I wanna be the very best, like no one ever was",
+        privacy: false
       },
       5: {
         id: 5,
         username: "imAMorty",
         email: "oh_geez_rick@gmail.com",
         displayName: display_name: "Morty",
-        bio: "Wubba Lubba Dub Dub! It's time to get schwifty in here!"
+        bio: "Wubba Lubba Dub Dub! It's time to get schwifty in here!",
+        privacy: true
       },
     },
     images: {
