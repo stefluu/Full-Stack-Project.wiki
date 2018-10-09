@@ -2,30 +2,37 @@
 - `Root`
 
 
-   *`App`
+   - `App`
 
-      *`Components`
+      - `Components`
 ***
 # Components:
-- /
+- `/`
 
-  *`Splash Page` if logged out
+  * `Splash Page` if logged out
 
-  *`ImagesIndex` if logged in
+  * `ImagesIndex` if logged in
 
-- /signup
+- `/signup`
 
-  *`SessionForm`
+  * `SessionForm`
 
-- /login
+- `/login`
 
-  *`SessionForm`
-  *Also displays "Continue as ____" if current user recognized from cookies
+  * `SessionForm`
+  * Also displays "Continue as ____" if current user recognized from cookies
 
-- /:userUsername
+- `/:username`
 
-  *`Profile Component`
+  * `Profile Component`
+     - displays no pictures and "follow" button if account is private & you are not following user
+     - displays photos of a user if public profile or you are following the user
 
-- /imageId
 
-  *`ImageShow`
+- `/:username/edit`
+
+  * `EditForm`
+
+- `/locations/:locationId`
+
+  * `LocationsIndex`
