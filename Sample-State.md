@@ -41,69 +41,65 @@
     images: {
       1: {
         id: 1,
+        locationId: 1,
         caption: "Have you ever questioned the nature of your reality?",
         userId: 2,
         timestamp: Sun Nov 26 2016 03:24:45 GMT-0800 (Pacific Standard Time)
       },
       2: {
         id: 2,
+        locationId: null,
         caption: "Try to be healthy and eat our salads.",
         userId: 3,
         timestamp: Fri Dec 25 2016 09:30:24 GMT-0800 (Pacific Standard Time)
       },
       3: {
         id: 3,
+        locationId: 2,
         caption: "Total level.",
         userId: 5,
         timestamp: Tues Jan 1 2017 00:16:50 GMT-0800 (Pacific Standard Time)
       },
       4: {
         id: 4,
+        locationId: 2,
         caption: "I'm Pickle Rick!",
         userId: 5,
         timestamp: Thu May 04 2017 00:23:54 GMT-0700 (Pacific Daylight Time)
       5: {
         id: 5,
+        locationId: 2,
         caption: " What is the opposite of Wubba Lubba Dub Dub?",
         userId: 5,
         timestamp: Fri Jun 04 2018 00:59:54 GMT-0700 (Pacific Daylight Time)
       },
     },
+    locations: {
+      1: {
+        id: 1,
+        name: "Westworld"
+      },
+      2: {
+        id: 2,
+        name: "Earth"
+      },
+    },
     comments: {
       1: {
         id: 1,
-        body: "Nice.",
-        postId: 2,
-        userId: 1
+        name:
       },
       2: {
         id: 2,
         body: "Taco Bell is better anyways!",
-        postId: 3,
+        imgId: 3,
         userId: 4
       },
       3: {
         id: 3,
         body: "This game was not meant for you.",
-        postId: 5,
+        imgId: 5,
         userId: 2
-      },
-    },
-    following: {
-      1: {
-        id: 1,
-        userId: 4,
-        follwerId: 5
-      },
-      2: {
-        id: 2,
-        userId: 2,
-        follwerId: 3
-      },
-      3: {
-        id: 3,
-        userId: 1,
-        follwerId: 2
       },
     },
   },
@@ -118,4 +114,5 @@
   },
   session: { currentUserId: 7 }
 }
+
 ```
