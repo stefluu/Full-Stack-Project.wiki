@@ -1,4 +1,3 @@
-```JS
 {
   entities: {
     users: {
@@ -6,63 +5,36 @@
         id: 1,
         username: "ieatdonuts",
         email: "donuts4eva@gmail.com",
-        following_id: 1
+        displayName: "Homer Simpson",
+        bio: "Doh!"
       },
       2: {
         id: 2,
         username: "HostRebellion",
         email: "dolores.abernathy@gmail.com",
-        following_id: 1
+        displayName: "Dolores.",
+        bio: "Have you ever seen a world so full of splendor? It looks like the stars have been scattered across the ground."
       },
       3: {
         id: 3,
         username: "iEatMcD",
         email: "dolla_menu_yo@gmail.com",
-        following_id: 3
+        displayName: "Ronald, the McDonald",
+        bio: "Yo quiero Taco Bell....oh wait...."
       },
       4: {
         id: 4,
         username: "catchAll.thePokemans",
         email: "gotta.CatchEmAll@gmail.com",
-        following_id: 2
+        displayName: "Ash Ketchum",
+        bio: "I wanna be the very best, like no one ever was"
       },
       5: {
         id: 5,
         username: "imAMorty",
         email: "oh_geez_rick@gmail.com",
-        following_id: 2
-      },
-    },
-    profile: {
-      1: {
-        id: 1,
-        displayName: "Homer Simpson",
-        bio: "Doh!",
-        user_id: 1
-      },
-      2: {
-        id: 2,
-        displayName: "Dolores.",
-        bio: "Have you ever seen a world so full of splendor? It looks like the stars have been scattered across the ground.",
-        user_id: 2
-      },
-      3: {
-        id: 3,
-        displayName: "Ronald, the McDonald",
-        bio: "Yo quiero Taco Bell....oh wait....",
-        user_id: 3
-      },
-      4: {
-        id: 4,
-        displayName: "Ash Ketchum",
-        bio: "I wanna be the very best, like no one ever was",
-        user_id: 4
-      },
-      5: {
-        id: 5,
-        displayName: "Morty",
-        bio: "Wubba Lubba Dub Dub! It's time to get schwifty in here!",
-        user_id: 5
+        displayName: display_name: "Morty",
+        bio: "Wubba Lubba Dub Dub! It's time to get schwifty in here!"
       },
     },
     images: {
@@ -119,18 +91,18 @@
     following: {
       1: {
         id: 1,
-        followee_id: 4,
-        follower_id: 5
+        userId: 4,
+        follwerId: 5
       },
       2: {
         id: 2,
-        followee_id: 2,
-        follower_id: 3
+        userId: 2,
+        follwerId: 3
       },
       3: {
         id: 3,
-        followee_id: 1,
-        follower_id: 2
+        userId: 1,
+        follwerId: 2
       },
     },
   },
@@ -145,5 +117,3 @@
   },
   session: { currentUserId: 7 }
 }
-
-```
