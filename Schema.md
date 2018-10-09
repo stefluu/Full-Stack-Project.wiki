@@ -24,12 +24,20 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `            | integer   | not null, primary key
 `caption`        | string    |
+`location_id`    | integer   |
 `user_id  `      | integer   | not null, indexed, foreign key
 `timestamp  `    | datetime  | not null
 
 - `user_id`   | indexed
+- `location_id`   | indexed
 - user has many images
 - img url not needed -> use AWS
+
+## `Locations`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `           | integer   | not null, primary key
+`name  `        | integer   | not null
 
 
 ## `Likes`
