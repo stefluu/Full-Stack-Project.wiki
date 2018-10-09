@@ -111,13 +111,19 @@
 
   ui: {
     loading: true/false,
-    sorting: true
+    sorting: true,
+    modal: false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    commentsForm: ["Comment body cannot be blank"]
+    commentsForm: ["Comment body cannot be blank"],
+    sessionForm: ["Username cannot be blank"],
+    sessionForm: ["Email cannot be blank"],
+    sessionForm: ["Password cannot be blank"],
+    sessionForm: ["Password must be at minimum 6 characters"]
   },
   session: { currentUserId: 7 }
 }
+
 
 ```
