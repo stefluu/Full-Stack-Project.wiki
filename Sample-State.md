@@ -117,10 +117,7 @@
   errors: {
     login: ["Incorrect username/password combination"],
     commentsForm: ["Comment body cannot be blank"],
-    sessionForm: ["Username cannot be blank"],
-    sessionForm: ["Email cannot be blank"],
-    sessionForm: ["Password cannot be blank"],
-    sessionForm: ["Password must be at minimum 6 characters"]
+    sessionForm: ["Username cannot be blank", "Email cannot be blank", "Password cannot be blank", "Password must be at minimum 6 characters"]
   },
   session: { currentUserId: 7 }
 }
