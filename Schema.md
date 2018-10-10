@@ -75,7 +75,7 @@ column name     | data type | details
 
 
 
-## `Following`
+## `Followings`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `            | integer   | not null, primary key
