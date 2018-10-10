@@ -2,13 +2,13 @@
 ## HTML
   - GET / `StaticPagesController#root`
 ## Users
-  - POST `/api/` 
-     - create new user that goes to home page, which is also the images index page, (users#new, users#create)
+  - POST `/api/users` 
+     - create new user that goes to home page, which is also the images index page, (users#create)
 
-  - GET `/api/:username` 
+  - GET `/api/users/:username` 
       - returns a specific user profile (users#show)
 
-  - POST `/api/:username/edit` 
+  - POST `/api/users/:username/edit` 
       - returns a specific user profile (users#edit, users#update)
 
 ## Session
@@ -21,31 +21,31 @@
 
 ## Images
 
-  - GET `/api/:image_id` 
+  - GET `/api/images/:image_id` 
       - shows specific image (images#show)
 
-  - GET `/api/` 
+  - GET `/api/images` 
       -shows index page with images filtered by whether the image belongs to a user the current user follows (images#index)
 
 ## Likes
 
-  - POST `/api/:image_id/likes` 
+  - POST `/api/images/:image_id/likes` 
       - like an image (likes#create)
 
-  - DELETE `/api/:image_id/likes` 
+  - DELETE `/api/images/:image_id/likes` 
       - unlike an image (likes#destroy)
 
 ## Comments
-  - POST `/api/:image_id/comments` 
+  - POST `/api/images/:image_id/comments` 
       - comment on an image (comments#create)
 
-  - DELETE `/api/:image_id/comments` 
+  - DELETE `/api/images/:image_id/comments` 
       - delete comment on an image (comments#destroy)
 
 ## Following
-  - POST `/api/:user_id/following` 
+  - POST `/api/following` 
       - follow a user (followings#create)
 
-  - DELETE `/api/:user_id/following` 
+  - DELETE `/api/following` 
       - unfollow a user (following#destroy)
 
