@@ -29,7 +29,7 @@ column name     | data type | details
 `caption`        | string    |
 `location_id`    | integer   |
 `user_id  `      | integer   | not null, indexed, foreign key
-`time_submitted` | datetime  | not null
+`date` | datetime  | not null
 
 - `user_id`   | indexed
 - `location_id`   | indexed
