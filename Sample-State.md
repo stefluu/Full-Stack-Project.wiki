@@ -111,7 +111,6 @@
 
   ui: {
     loading: true/false,
-    sorting: true,
     modal: false
   },
   errors: {
